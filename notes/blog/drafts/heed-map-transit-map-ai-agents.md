@@ -4,7 +4,6 @@ subtitle: "One command reads logs already on your computer and draws every run a
 summary: "Heed‑map turns your AI coding agent logs (Claude Code, Cursor, Codex) into an interactive transit‑style visualization—locally, with zero setup, nothing uploaded. It’s the “see” layer of Heed’s three‑part product: see → fix → prove."
 publishedAt: 2026-12-07
 tag: ai-agents
-image: /images/blog/heed-map-screenshot.png
 ---
 
 I’ve been building [Heed](https://www.takeheed.ai), a human‑oversight platform for AI agents. The hardest problem wasn’t the approval API—it was getting teams to **see** what their agents were actually doing before they’d pay to **control** it.
